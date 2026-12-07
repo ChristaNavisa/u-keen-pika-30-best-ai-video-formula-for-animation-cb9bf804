@@ -16,16 +16,16 @@ LINES = (
     'CARRY: last frame starts the next scene; check sheet+seed+ref before every render, re-render on drift.',
 )
 
-ENTRY = "\n".join(LINES)
+ENTRY_TEXT = "\n".join(LINES)
 
 
 def main():
     import os
-    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
+    assert 1 <= len(ENTRY_TEXT) <= 1000, len(ENTRY_TEXT)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(f"entry chars: {len(ENTRY)}")
+        f.write(ENTRY_TEXT)
+    print(f"entry chars: {len(ENTRY_TEXT)}")
 
 
 if __name__ == "__main__":
